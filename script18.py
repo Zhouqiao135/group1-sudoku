@@ -1,1 +1,0 @@
-pip install numpy scipy pandas openpyxl
