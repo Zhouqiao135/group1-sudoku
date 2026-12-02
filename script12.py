@@ -1,0 +1,5 @@
+h=float(input("Enter the value of h: "))
+k=float(input("Enter the value of k: "))
+r=float(input("Enter the radius r: "))
+x=float(input("Enter the x coordinate of point P: "))
+y=float(input("Enter the y coordinate of point P: "))
