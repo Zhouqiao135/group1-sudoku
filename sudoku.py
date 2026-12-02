@@ -1,6 +1,6 @@
 import sys
 import pygame
-from board import Board
+from sudoku_board import Board
 WIDTH = 540
 BOARD_HEIGHT = 540
 HEIGHT = 600
